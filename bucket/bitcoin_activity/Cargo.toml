@@ -1,0 +1,13 @@
+[package]
+name = "bitcoin_activity"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+path = "bitcoin_activity.rs"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+lens_sdk = "^0.7.0"
